@@ -1,0 +1,21 @@
+# MATLAB temporary / autosave
+*.asv
+*.mex*
+*.p
+*.mlx.autosave
+*.slxc
+*.slprj/
+*.autosave
+
+# Large or generated
+*.mat
+*.fig
+results/
+data/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
